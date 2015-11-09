@@ -6,4 +6,5 @@ I use a treadmill desk.  However, there are circumstances where I pause/stop the
 2. Motivate me to increase speed/workout (future?)
 3. Provide stats/metrics to track (future)
 
-
+# Design
+v1 - Prototype
